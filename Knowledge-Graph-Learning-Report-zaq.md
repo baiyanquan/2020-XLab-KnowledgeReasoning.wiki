@@ -20,11 +20,11 @@
     
 ## 知识图谱的技术架构
 
-![Technical architecture of knowledge graph](Knowledge_Graph/knowledge_graph.png)
+![Technical architecture of knowledge graph](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/knowledge_graph.png)
     
 ## 知识图谱的体系结构
 
-![](Knowledge_Graph/knowledge_graph_2.png)
+![](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/knowledge_graph_2.png)
 
 知识图谱架构主要的部分有：
 
@@ -38,14 +38,14 @@
        - 实体消岐–专门用于解决同名实体产生歧义问题的技术。
        - 实体对齐–主要用于消除异构数据中实体冲突、指向不明等不一致性问题，可以从顶层创建一个大规模的统一知识库，从而帮助机器理解多源异质的数据，形成高质量的知识库。
        - 实体链接技术也可以从整体层面分类如下：
-        ![connection](Knowledge_Graph/connection.png)
+        ![connection](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/connection.png)
     - 知识合并
     - 知识加工
     - 知识更新
     - 知识表示
 - 知识加工：
     - 知识推理：在已有的知识库基础上进一步挖掘隐含的知识和，从而丰富、扩展知识库
-    ![reasoning](Knowledge_Graph/knowledge_reasoning.png)
+    ![reasoning](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/knowledge_reasoning.png)
     - 本体构建
 - 知识表现
     - 距离模型
@@ -70,7 +70,7 @@
             - KG2E模型。
             
 
-![representation](Knowledge_Graph/knowledge_representation.png)
+![representation](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/knowledge_representation.png)
 
 # RDF表现形式
 
@@ -292,11 +292,11 @@ owl语言的逻辑基础：描述逻辑。
 
 下图给出描述逻辑的语义表：
 
-![](Knowledge_Graph/language_table.png)
+![](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/language_table.png)
 
 因为owl采用描述逻辑，因此下图给出了描述逻辑与owl词汇的对应表：
 
-![](Knowledge_Graph/owl_language_table.png)
+![](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/owl_language_table.png)
 
 #### 功能
 
@@ -358,7 +358,7 @@ OWL有两个主要的功能：
         rdfs:domain :Place;
         rdfs:range xsd:string .
 ```
-![](Knowledge_Graph/data_and_owl.png)
+![](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/data_and_owl.png)
 
 数据属性用青色表示，对象属性用蓝色表示
 
@@ -417,9 +417,9 @@ OWL有两个主要的功能：
 
 Tableaux，适用于检查某一本体概念的可满足性，以及实例检测，基本思想是通过一系列规则构建Abox，以检测可满足性，互殴者检测某一实例是否存在于某概念，基本思想类似于一阶逻辑的归结反驳。
 
-![tableaux](Knowledge_Graph/tableaux.png)
+![tableaux](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/tableaux.png)
 
-![](Knowledge_Graph/tableaux_eg.png)
+![](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/tableaux_eg.png)
 
 本体推理的局限：
 
@@ -478,11 +478,11 @@ has_child(Alice, Bob) : −
 
 Datalog 推理举例
 
-![](Knowledge_Graph/datalog_eg.png)
+![](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/datalog_eg.png)
 
 相关工具
 
-![](Knowledge_Graph/datalog_tool.png)
+![](https://github.com/gitforzaq/pic/blob/master/Knowledge-Graph/datalog_tool.png)
 
 #### Jena， Drools， RDF4J等
 
