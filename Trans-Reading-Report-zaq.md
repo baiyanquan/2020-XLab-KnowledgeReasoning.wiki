@@ -27,7 +27,9 @@ Freebase是一个根据现实生活自更新的庞大数据库。TransE论文基
 
 要优化的目标函数使用带negative sampling 的 max margin损失函数，即：
 L(y, y') = max(0, margin - y + y'),其中y表示正样本的得分，y‘表示负样本的得分。自笑话这个损失函数可以使正样本的得分越来越高而负样本的得分越来越低，但是两个得分差距大到一定距离(margin)就足够了，再大的话得到的loss也只是0.在这里因为正负样本得分用的是距离，所以要加负号，即最终的损失函数为：
+
 ![](https://github.com/gitforzaq/pic/blob/master/TransE/L(h, r, t).png)
+
 其中：
 ![](https://github.com/gitforzaq/pic/blob/master/TransE/d.png)
 在实际应用中可以使用L1或L2范数。
