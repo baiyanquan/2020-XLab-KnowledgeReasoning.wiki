@@ -9,6 +9,7 @@
 ### Anqi Zhu
 
 - [Knowledge Graph Learning Report](https://github.com/baiyanquan/2020-XLab-KnowledgeReasoning/wiki/Knowledge-Graph-Learning-Report-zaq)
+- [Trans Paper Reading Report](https://github.com/baiyanquan/2020-XLab-KnowledgeReasoning/wiki/Trans-Reading-Report-zaq)
 
 ### Zhe Zhang
 
