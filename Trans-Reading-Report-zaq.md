@@ -23,21 +23,21 @@ Freebase是一个根据现实生活自更新的庞大数据库。TransE论文基
 
 给定三元组(h, l, t)的训练集S，该训练集S由两个实体h，t和关系l组成，其中h, t∈E(实体的集合)，l∈L(关系的集合)。
 则模型的基本思想是：由标记为l的边表示的基本关系对应于嵌入式翻译，比如，当(h, l ,t)成立时，则h+l ≈ t； 反之，则h+l应当尽量远离t。
-![](TransE/transE.png)
+![](https://github.com/gitforzaq/pic/blob/master/TransE/transE.png)
 
 要优化的目标函数使用带negative sampling 的 max margin损失函数，即：
 L(y, y') = max(0, margin - y + y'),其中y表示正样本的得分，y‘表示负样本的得分。自笑话这个损失函数可以使正样本的得分越来越高而负样本的得分越来越低，但是两个得分差距大到一定距离(margin)就足够了，再大的话得到的loss也只是0.在这里因为正负样本得分用的是距离，所以要加负号，即最终的损失函数为：
-![](TransE/L(h, r, t).png)
+![](https://github.com/gitforzaq/pic/blob/master/TransE/L(h, r, t).png)
 其中：
-![](TransE/d.png)
+![](https://github.com/gitforzaq/pic/blob/master/TransE/d.png)
 在实际应用中可以使用L1或L2范数。
 
 在模型的训练过程中，transE采用最大间隔方法，最小化目标函数，目标函数如下：
-![](TransE/l.png)
+![](https://github.com/gitforzaq/pic/blob/master/TransE/l.png)
 其中，S是知识库中的三元组即训练集，S‘是负采样的三元组，通过替换h或t所得，是人为随机生成的。Y是取值大于0的间隔距离参数，是一个超参数，[x]+表示正值函数，即x > 0，[x]+ = x; 当x <= 0时，[x]+ = 0。算法模型中梯度更新只需要计算距离d(h+r, t)和d(h'+r, t')
 
 训练模型如下：
-![](TransE/algorithm.png)
+![](https://github.com/gitforzaq/pic/blob/master/TransE/algorithm.png)
 
 
 # Learning Entity and Relation Embeddings forKnowledge Graph Completion
