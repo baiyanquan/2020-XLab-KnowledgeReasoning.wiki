@@ -21,4 +21,4 @@
 
 - [TransR Paper Reading Report](https://github.com/baiyanquan/2020-XLab-KnowledgeReasoning/wiki/TransR-Paper-Reading-Report-Zhe-Zhang)
 - [Docker Learning Report](https://github.com/baiyanquan/2020-XLab-KnowledgeReasoning/wiki/Docker-Learning-Report)
-
+- [Kubernetes Learning Report](https://github.com/baiyanquan/2020-XLab-KnowledgeReasoning/wiki/Kubernetes-Learning-Report-Zhe-Zhang)
